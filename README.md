@@ -70,4 +70,4 @@ A text-based bot that responds differently based on the user's input style.
 - **JavaScript (ES6+)**
 - **HTML5** (for the runner page)
 
-Enjoy coding!
+Ceci est le readme de l'exercice de JavaScript du Jour 1 de semaine 3
